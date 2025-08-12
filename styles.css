@@ -27,4 +27,19 @@ img {
     border-radius: 5px; /* Zaokrąglenie rogów */
     z-index: 10; /* Ustala kolejność nakładania */
 }
-
+.flaga {
+    position: absolute;
+    top: 1222px;      /* Odległość od góry strony, dostosuj według potrzeb */
+    left: 210px;     /* Odległość od lewej strony, dostosuj według potrzeb */
+    z-index: 100;   /* Wyższy niż inne elementy */
+    width: 220px;   /* Opcjonalnie: rozmiar flagi */
+    height: auto;
+}
+.godlo {
+    position: absolute;
+    top: 1415px;      /* Odległość od góry strony, dostosuj według potrzeb */
+    left: 210px;     /* Odległość od lewej strony, dostosuj według potrzeb */
+    z-index: 100;   /* Wyższy niż inne elementy */
+    width: 110px;   /* Opcjonalnie: rozmiar godła */
+    height: auto;
+}
